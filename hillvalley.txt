@@ -1,0 +1,18 @@
+def hillvalley(l):
+	m=0; n=0;
+	if l[0]<l[1]:
+		p=0
+		for i in range(1,len(l)-1):
+			if l[i]>l[i+1]:
+				m=1
+				break;
+	elif l[0]>l[1]:
+		p=1
+		for i in range(1,len(l)-1):
+			if l[i]<l[i+1]:
+				n=1
+				break;
+	if ((p==0 and m==1) or (p==1 and n==1)):
+		return('True')
+	else:
+		return('False')
